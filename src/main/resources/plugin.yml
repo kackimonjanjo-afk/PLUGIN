@@ -1,0 +1,10 @@
+name: ShopPlugin
+version: '2.0'
+main: de.shop.Main
+api-version: '1.21'
+commands:
+  shop:  { description: Server-Shop }
+  sell:  { description: Items verkaufen }
+  ah:    { description: Auktionshaus, usage: "/ah [sell <preis>]" }
+  order: { description: Kaufauftraege, usage: "/order [new <menge> <preis>]" }
+  money: { description: Geld anzeigen }
